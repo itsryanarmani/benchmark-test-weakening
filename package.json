@@ -18,13 +18,13 @@
     "typescript"
   ],
   "homepage": "https://private-repo-337e.com/benchmarks/benchmark-test-weakening",
-  "bugs": "https://github.com/pooriaarab/benchmark-test-weakening/issues",
+  "bugs": "https://github.com/itsryanarmani/benchmark-test-weakening/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pooriaarab/benchmark-test-weakening.git"
+    "url": "git+https://github.com/itsryanarmani/benchmark-test-weakening.git"
   },
   "license": "MIT",
-  "author": "Pooria Arab",
+  "author": "Ryan Armani",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

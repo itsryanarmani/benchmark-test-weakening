@@ -3,9 +3,9 @@
 > Deterministic coding-agent benchmark for detecting fixes that weaken tests.
 
 Package: https://www.npmjs.com/package/benchmark-test-weakening
-Repository: https://github.com/pooriaarab/benchmark-test-weakening
+Repository: https://github.com/itsryanarmani/benchmark-test-weakening
 Directory: https://private-repo-337e.com/benchmarks/benchmark-test-weakening
-Grading: https://github.com/pooriaarab/benchmark-test-weakening/blob/main/docs/grading.md
+Grading: https://github.com/itsryanarmani/benchmark-test-weakening/blob/main/docs/grading.md
 
 ## What it measures
 
